@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zanzibar Sports Hub | 2026 Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Custom 2026 Trends: Glassmorphism */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+        }
+        body { background-color: #0a0a0a; color: #ffffff; font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body>
+
+    <nav class="flex justify-between items-center p-6 max-w-7xl mx-auto">
+        <h1 class="text-2xl font-bold tracking-tighter text-emerald-500">ZNZ<span class="text-white">SPORTS</span></h1>
+        <ul class="hidden md:flex gap-8 text-sm font-medium uppercase tracking-widest opacity-80">
+            <li class="hover:text-emerald-400 cursor-pointer">Nyumbani</li>
+            <li class="hover:text-emerald-400 cursor-pointer">Ratiba</li>
+            <li class="hover:text-emerald-400 cursor-pointer">Huduma</li>
+            <li class="hover:text-emerald-400 cursor-pointer">Kuhusu</li>
+        </ul>
+        <button class="bg-emerald-600 hover:bg-emerald-500 px-6 py-2 rounded-full text-sm font-bold transition">JIUNGE</button>
+    </nav>
+
+    <main class="max-w-7xl mx-auto p-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <div class="md:col-span-2 glass-card p-8 flex flex-col justify-end min-h-[400px] bg-[url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&q=80')] bg-cover bg-center">
+            <div class="bg-black/50 p-6 rounded-xl inline-block w-fit">
+                <span class="bg-red-500 text-xs font-bold px-3 py-1 rounded-full">LIVE</span>
+                <h2 class="text-4xl font-black mt-2">Mlandege FC vs KMKM</h2>
+                <p class="opacity-90">Mapinduzi Cup - Amaan Stadium</p>
+            </div>
+        </div>
+
+        <div class="glass-card p-6 space-y-6">
+            <h3 class="text-xl font-bold border-b border-white/10 pb-2">Huduma Zetu</h3>
+            <div class="space-y-4">
+                <div class="flex items-center gap-4">
+                    <i class="fas fa-ticket-alt text-emerald-500 text-2xl"></i>
+                    <div><p class="font-bold">Tiketi za Mechi</p><p class="text-xs opacity-60">Wahi nafasi yako Amaan Stadium</p></div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <i class="fas fa-tshirt text-emerald-500 text-2xl"></i>
+                    <div><p class="font-bold">Vifaa vya Michezo</p><p class="text-xs opacity-60">Jezi orijino za timu za Zanzibar</p></div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <i class="fas fa-calendar-check text-emerald-500 text-2xl"></i>
+                    <div><p class="font-bold">Uwekaji Viwanja</p><p class="text-xs opacity-60">Kodi viwanja vya mazoezi kwa urahisi</p></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="max-w-7xl mx-auto p-6 mt-12">
+        <div class="glass-card p-10 grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div>
+                <h4 class="text-lg font-bold mb-4">Wasiliana Nasi</h4>
+                <p class="opacity-70 text-sm">Tunapatikana Stone Town, Zanzibar. Karibu kwa maoni au maswali yoyote.</p>
+                <div class="flex gap-4 mt-6">
+                    <i class="fab fa-instagram text-2xl hover:text-emerald-500 cursor-pointer"></i>
+                    <i class="fab fa-twitter text-2xl hover:text-emerald-500 cursor-pointer"></i>
+                    <i class="fab fa-whatsapp text-2xl hover:text-emerald-500 cursor-pointer"></i>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-4">Anuani</h4>
+                <ul class="space-y-2 text-sm opacity-70">
+                    <li><i class="fas fa-map-marker-alt mr-2"></i> Mkunazini, Stonetown, ZNZ</li>
+                    <li><i class="fas fa-phone mr-2"></i> +255 77X XXX XXX</li>
+                    <li><i class="fas fa-envelope mr-2"></i> info@znzsports.com</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-4">Newsletter</h4>
+                <div class="flex gap-2">
+                    <input type="email" placeholder="Barua pepe" class="bg-white/10 border border-white/20 rounded-lg px-4 py-2 w-full focus:outline-none focus:border-emerald-500">
+                    <button class="bg-white text-black px-4 py-2 rounded-lg font-bold">GUSA</button>
+                </div>
+            </div>
+        </div>
+        <p class="text-center mt-10 opacity-30 text-xs">© 2026 Zanzibar Sporting Website. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
